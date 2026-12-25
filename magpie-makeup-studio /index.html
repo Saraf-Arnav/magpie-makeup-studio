@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magpie Makeup Studio | Saloni Saraf — Hyderabad Bridal Makeup Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ivory: #FAF7F2;
+      --beige: #F0E6D8;
+      --gold: #B8935A;
+      --gold-dark: #967441;
+      --ink: #1A1816;
+      --muted: #5C554E;
+      --border: #E4D8C8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    nav { display: flex; gap: 1.5rem; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; }
+    nav a:hover { color: var(--gold); }
+
+    /* Hero */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 5.5rem 1.5rem 4.5rem;
+      text-align: center;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.6rem, 6vw, 4.6rem);
+      line-height: 1.08;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--gold-dark);
+    }
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 2.5rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.9rem 1.85rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px solid var(--ink);
+      transition: all 0.25s ease;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: var(--ivory);
+    }
+    .btn-primary:hover {
+      background: var(--gold-dark);
+      border-color: var(--gold-dark);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+    }
+    .btn-outline:hover {
+      background: var(--beige);
+    }
+
+    /* Sections */
+    section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+    }
+    .section-head {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      margin-bottom: 0.5rem;
+    }
+    .section-head p { color: var(--muted); }
+
+    /* Band */
+    .beige-band {
+      background: var(--beige);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .stat strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      color: var(--gold-dark);
+    }
+    .stat span { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+    /* Cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 2rem;
+    }
+    .card h3 { font-size: 1.55rem; margin-bottom: 0.6rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Booking Options */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .booking-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+    .booking-card h3 { font-size: 1.75rem; margin-bottom: 0.5rem; }
+    .booking-card p { color: var(--muted); }
+
+    /* Pills */
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+    .pill {
+      padding: 0.6rem 1.3rem;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* Gallery Placeholder */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .gallery-slot {
+      aspect-ratio: 4 / 5;
+      background: var(--beige);
+      border: 1px dashed var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: var(--ivory);
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+    }
+    footer h2 { font-size: 2.2rem; margin-bottom: 0.75rem; }
+    footer p { color: #C9BFB3; margin-bottom: 1.5rem; }
+    footer .links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; font-size: 0.9rem; }
+    footer a:hover { color: var(--gold); }
+    .copyright { margin-top: 2.5rem; font-size: 0.78rem; color: #8A8177; }
+
+    @media (max-width: 640px) {
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-inner">
+      <div class="brand">Magpie Makeup Studio</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#bookings">Book</a>
+        <a href="#locations">Locations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow">Hyderabad Bridal Makeup Artist &amp; Educator</div>
+      <h1>True Beauty Isn’t Loud… <em>It’s Luminous.</em></h1>
+      <p>Skin-focused, soft dewy bridal artistry by Saloni Saraf. No heavy layers—just effortless, timeless elegance in-studio in Hyderabad or on-location across Telangana &amp; Andhra Pradesh.</p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://wa.me/917780715169?text=Hi%20Saloni%2C%20I%27d%20like%20to%20book%20a%20Studio%20Appointment%20at%20Magpie%20Makeup%20Studio." target="_blank">Visit the Studio</a>
+        <a class="btn btn-outline" href="https://wa.me/917780715169?text=Hi%20Saloni%2C%20I%27d%20like%20to%20inquire%20about%20On-Location%20Bridal%20Makeup." target="_blank">Book On-Location Makeup</a>
+      </div>
+    </div>
+
+    <div class="beige-band">
+      <section id="about">
+        <div class="about-grid">
+          <div>
+            <div class="eyebrow">About the Artist</div>
+            <h2>Saloni Saraf</h2>
+            <p style="margin-top: 1rem; color: var(--muted);">
+              Founder of Magpie Makeup Studio, Saloni Saraf specializes in understated luxury—celebrating skin first and elevating it with soft glam, mapped brows, and seamless blending. Whether it’s a traditional South Indian Muhurtham, Pellikuthiuru, North Indian bridal lehenga, or cocktail night, every look is crafted to feel like you.
+            </p>
+            <div class="stats">
+              <div class="stat"><strong>5,989</strong><span>Followers</span></div>
+              <div class="stat"><strong>494</strong><span>Portfolio Posts</span></div>
+              <div class="stat"><strong>1M+</strong><span>Reels Milestone</span></div>
+            </div>
+          </div>
+          <div class="gallery-slot" style="aspect-ratio: 4/4;">
+            Replace with Saloni Saraf portrait from @magpie_makeup_studio
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="services">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>Complete bridal and event styling, tailored to your outfit, features, and celebration.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Bridal Makeup</h3>
+          <p>Traditional South Indian, Telugu, Pellikuthiuru, Muhurtham, and North Indian bridal looks with luminous, long-wear skin finishes.</p>
+        </div>
+        <div class="card">
+          <h3>Engagement, Sangeet &amp; Cocktail</h3>
+          <p>Modern soft glam, dewy skin, and statement eyes built to shine under lights and last through every celebration.</p>
+        </div>
+        <div class="card">
+          <h3>Hairstyling</h3>
+          <p>Classic bridal buns, floral braids, and contemporary waves customized to complement your jewelry and veil.</p>
+        </div>
+        <div class="card">
+          <h3>Saree Draping</h3>
+          <p>Crisp, secure, and graceful draping for Kanjeevaram, pattu, silk sarees, and bridal lehengas.</p>
+        </div>
+        <div class="card">
+          <h3>Makeup Education</h3>
+          <p>Hands-on sessions and classes covering skin prep, brow mapping, dewy base techniques, and bridal finishing.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="beige-band">
+      <section id="products">
+        <div class="section-head">
+          <h2>Luxury Kit Favorites</h2>
+          <p>Curated high-end products chosen for silk-like, non-cakey bridal wear.</p>
+        </div>
+        <div class="pill-list">
+          <div class="pill">NARS Light Reflecting &amp; Sheer Glow</div>
+          <div class="pill">Hourglass Vanish</div>
+          <div class="pill">Charlotte Tilbury Airbrush Setting Spray</div>
+          <div class="pill">Anastasia Beverly Hills Brow Wiz</div>
+        </div>
+      </section>
+    </div>
+
+    <section id="bookings">
+      <div class="section-head">
+        <h2>Book Your Date</h2>
+        <p>Message on WhatsApp to check availability—studio or on-location.</p>
+      </div>
+      <div class="booking-grid">
+        <div class="booking-card">
+          <div>
+            <h3>Visit the Studio</h3>
+            <p>Private, relaxed appointments at Magpie Makeup Studio in Hyderabad. Exact studio address shared upon booking confirmation.</p>
+          </div>
+          <a class="btn btn-primary" style="text-align: center;" href="https://wa.me/917780715169?text=Hi%20Saloni%2C%20I%27d%20like%20to%20book%20a%20Studio%20Appointment%20in%20Hyderabad." target="_blank">Book Studio on WhatsApp</a>
+        </div>
+        <div class="booking-card">
+          <div>
+            <h3>On-Location Makeup</h3>
+            <p>Saloni travels to your wedding venue or home across Hyderabad, Karimnagar, Vijayawada, Guntur, and Tirupati. Share your event date and venue when messaging.</p>
+          </div>
+          <a class="btn btn-outline" style="text-align: center;" href="https://wa.me/917780715169?text=Hi%20Saloni%2C%20I%27d%20like%20to%20check%20availability%20for%20On-Location%20Makeup." target="_blank">Book On-Location on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-head">
+        <h2>Portfolio Highlights</h2>
+        <p>Swap these placeholders with your favorite photos from <a href="https://www.instagram.com/magpie_makeup_studio/" target="_blank" style="color: var(--gold-dark); text-decoration: underline;">@magpie_makeup_studio</a>.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-slot">Royal Blue Silk Bridal Look</div>
+        <div class="gallery-slot">Modern South Indian Bride</div>
+        <div class="gallery-slot">Sangeet &amp; Cocktail Soft Glam</div>
+        <div class="gallery-slot">Hairstyling &amp; Saree Draping</div>
+      </div>
+    </section>
+
+    <section id="locations">
+      <div class="section-head">
+        <h2>Locations Served</h2>
+        <p>Hyderabad (including Jubilee Hills, Banjara Hills &amp; Secunderabad) and outstation weddings.</p>
+      </div>
+      <div class="pill-list">
+        <div class="pill">Hyderabad</div>
+        <div class="pill">Karimnagar</div>
+        <div class="pill">Vijayawada</div>
+        <div class="pill">Guntur</div>
+        <div class="pill">Tirupati</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Magpie Makeup Studio</h2>
+    <p>Bookings &amp; Collaborations: +91 77807 15169</p>
+    <div class="links">
+      <a href="https://wa.me/917780715169" target="_blank">WhatsApp</a>
+      <a href="tel:+917780715169">Call Now</a>
+      <a href="https://www.instagram.com/magpie_makeup_studio/" target="_blank">Instagram (@magpie_makeup_studio)</a>
+    </div>
+    <div class="copyright">© 2026 Magpie Makeup Studio · Saloni Saraf</div>
+  </footer>
+
+</body>
+</html>
